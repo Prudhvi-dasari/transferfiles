@@ -38,3 +38,7 @@ Discuss substantial changes in an issue first. Fork the repository, make a focus
 ## License
 
 No LICENSE file was present at the repository root when this README was added. Contact the maintainer about reuse terms.
+
+## Continuous integration
+
+GitHub Actions runs npm ci and npm run build on pushes and pull requests. This checks the frontend build only; it does not test uploads, downloads, or the deployed backend.
